@@ -1,0 +1,178 @@
+{
+  "Automobile": [
+    {
+      "C_id": 19,
+      "name": "Car",
+      "prompt": "An image depicting a passenger car or light motor vehicle, designed for personal transportation seating up to 5-7 people. The focus should be on the car's shape, wheels, windows, headlights, and exterior details to enable effective recognition by AI models."
+    },
+    {
+      "C_id": 101,
+      "name": "Truck",
+      "prompt": "An image showing a truck, lorry, or heavy motor vehicle used for transporting goods. The image should clearly display the truck's size, cargo area, wheels, front grill, and other distinctive features for accurate identification."
+    },
+    {
+      "C_id": 102,
+      "name": "Other",
+      "prompt": "An image without recognizable vehicles like cars or trucks, possibly showing a general scene, abstract pattern, or unidentifiable objects. Visual features should be distinct enough to clarify the absence of vehicles or people."
+    }
+  ],
+  "Salon": [
+    {
+      "C_id": 20,
+      "name": "Salon Interior",
+      "prompt": "The interior of a hair or beauty salon highlighting activities like hair styling, cutting, coloring, or makeovers. Key visual elements include salon chairs, mirrors, washing stations, hair products, beauty equipment, staff, and clients."
+    },
+    {
+      "C_id": 103,
+      "name": "Salon Exterior",
+      "prompt": "An image showing the exterior facade or outside area of a hair or beauty salon building, featuring signage, windows, entryways, and any outdoor decor signaling a salon environment."
+    },
+    {
+      "C_id": 104,
+      "name": "Hair Spa",
+      "prompt": "Images depicting specialized hair care treatments, relaxing hair spa settings, and related equipment within a salon. Should include visuals of hair masks, scalp treatments, and serene ambiance typical to hair spas."
+    },
+    {
+      "C_id": 105,
+      "name": "Hair Cut",
+      "prompt": "Visuals of hair cutting activities in a salon, showcasing hairstylists using scissors or clippers on clients. Images should highlight the action, tools, and salon environment."
+    },
+    {
+      "C_id": 106,
+      "name": "Hair Style",
+      "prompt": "Images showing the process of hair styling with tools like hair dryers, curling irons, straighteners, and finished hairstyles, capturing professional hairstyling in a salon setting."
+    },
+    {
+      "C_id": 119,
+      "name": "Nail Art",
+      "prompt": "Images showcasing intricate nail designs, nail art tools, and the process of nail painting or decoration within a salon context."
+    },
+    {
+      "C_id": 120,
+      "name": "Salon Poster",
+      "prompt": "Images showcasing promotional posters for salons, highlighting hair and beauty products, available services, menus, pricing details, discounts, offers, and visual elements that convey the overall salon experience. The poster should be clear, visually appealing, and contain readable text or graphics relevant to salon marketing."
+    },
+    {
+      "C_id": 107,
+      "name": "Other",
+      "prompt": "Salon-related images that do not clearly fit into interior, exterior, or specific haircare activity categories, but still belong to the salon context."
+    }
+  ],
+  "Bridal": [
+    {
+      "C_id": 25,
+      "name": "Couple",
+      "prompt": "Two individuals, typically an adult male and an adult female, or two individuals of any gender, shown together in a close relationship, often exhibiting affection, engagement, or partnership. This could include romantic partners, engaged or married couples, or two close companions."
+    },
+    {
+      "C_id": 23,
+      "name": "Bride",
+      "prompt": "A person dressed as a bride, wearing traditional wedding attire such as a white gown, veil, bouquet, and bridal accessories, clearly emphasizing the ceremonial aspects and makeup for identification."
+    },
+    {
+      "C_id": 108,
+      "name": "Groom",
+      "prompt": "A person dressed as a groom in formal wedding clothing such as a tuxedo or suit, complemented by accessories like boutonniere and cufflinks, highlighting a bridal ceremony context."
+    },
+    {
+      "C_id": 109,
+      "name": "Bridal Makeup",
+      "prompt": "Close-up images focusing on bridal makeup application, featuring brushes, cosmetics, and facial details emphasizing the artistry and style tailored for wedding ceremonies."
+    },
+    {
+      "C_id": 110,
+      "name": "Bridal Mehendi",
+      "prompt": "Images emphasizing henna or mehendi patterns on hands or feet, showing intricate and colorful designs typical of wedding rituals and bridal celebrations."
+    },
+    {
+      "C_id": 9,
+      "name": "Other",
+      "prompt": "Other bridal-related images not classified under specific subcategories but relevant to weddings, preparations, or ceremonies."
+    }
+  ],
+  "Poster": [
+    {
+      "C_id": 112,
+      "name": "Menu",
+      "prompt": "Images showing clear and readable food or service menus, with visible text, item listings, prices, and formatting suitable for recognition."
+    },
+    {
+      "C_id": 113,
+      "name": "Signboard",
+      "prompt": "Outdoor or indoor signboards featuring business names, logos, directions, or advertisements with clear typography and design elements."
+    },
+    {
+      "C_id": 114,
+      "name": "Advertising Poster",
+      "prompt": "Promotional posters designed with vibrant graphics, text, and visuals intended to attract attention, advertise products or events, and communicate marketing messages."
+    },
+    {
+      "C_id": 111,
+      "name": "Educational Poster",
+      "prompt": "Images of educational posters containing informative content, diagrams, charts, books, students in uniforms or illustrations intended for learning purposes, with clear text and visual aids."
+    },
+    {
+      "C_id": 116,
+      "name": "Salon Poster",
+      "prompt": "Images showcasing promotional posters for salons, highlighting hair and beauty products, available services, menus, pricing details, discounts, offers, and visual elements that convey the overall salon experience. The poster should be clear, visually appealing, and contain readable text or graphics relevant to salon marketing."
+    },
+    {
+      "C_id": 115,
+      "name": "Other",
+      "prompt": "Posters of miscellaneous types not falling under menus, signboards, or advertising but containing identifiable visual content useful for classification."
+    }
+  ],
+  "Card": [
+    {
+      "C_id": 116,
+      "name": "Business Card",
+      "prompt": "Images displaying business cards with clear text information including names, titles, contact details, logos, and design layouts suitable for recognition and classification."
+    },
+    {
+      "C_id": 117,
+      "name": "Wedding Card",
+      "prompt": "Images showing wedding invitation cards featuring artistic designs, wedding motifs, readable fonts, venue details, and decorative elements typical of invitation cards."
+    },
+    {
+      "C_id": 118,
+      "name": "Other",
+      "prompt": "Other types of cards that do not fit established subcategories but contain distinguishable visual features."
+    }
+  ],
+  "Cigertte & Alcohol": [
+    {
+      "C_id": 121,
+      "name": "Cigarette",
+      "prompt": "Images of cigarettes, including packs or individual cigarettes, clearly showing brand names, packaging designs, and any visible text or logos."
+    },
+    {
+      "C_id": 122,
+      "name": "Alcohol",
+      "prompt": "Images of alcoholic beverages, including bottles, cans, or labels, with clear branding and product information for identification."
+    },
+    {
+      "C_id": 123,
+      "name": "Other",
+      "prompt": "Images related to tobacco or alcohol that do not fit into specific categories but contain identifiable features."
+    }
+  ],
+  "Digital_image_check": [
+    {
+      "C_id": 124,
+      "name": "Digital Image",
+      "prompt": "High-resolution image that is entirely digitally created or manipulated, including vector graphics, computer-generated illustrations, or digital artwork. Features smooth lines, perfect shapes, uniform colors, and no real-world textures or imperfections. Typically rendered with vibrant colors, clean edges, and consistent lighting. The image does not depict photographed real-world scenes or physical objects; instead, it is designed or generated using software."
+    },
+    {
+      "C_id": 125,
+      "name": "Non Digital Image",
+      "prompt": "A photograph of a physical, printed fast-food poster pinned to a wall, where you can clearly see the paper's texture, small creases or folds, illumination from indoor lights with corresponding reflections or glare, slightly uneven framing, and an authentic background. Realistic color reproduction and subtle imperfections reinforce that this is a tangible object photographed in its environment, not a digital rendering or edit."
+    }
+  ],
+  "Uncategorized": [
+    {
+      "C_id": 0,
+      "name": "Uncategorized",
+      "prompt": "Images that do not fit into any specific category or subcategory, containing general visual content without identifiable features related to automobiles, salons, bridal themes, posters, or cards."
+    }
+  ]
+}

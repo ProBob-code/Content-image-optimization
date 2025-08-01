@@ -1,0 +1,38 @@
+version: "3.8"
+
+services:
+  clip_process_bob:
+    image: "clip_process_bob"
+    build: .
+    container_name: clip_process_bob
+    restart: unless-stopped
+    privileged: true
+    network_mode: bridge
+    runtime: nvidia
+    environment:
+      - ENVIRONMENT=prod
+      - NVIDIA_VISIBLE_DEVICES=all
+      - NVIDIA_DRIVER_CAPABILITIES=all
+      - CUDA_VISIBLE_DEVICES=0
+      - PATH=/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+      - LD_LIBRARY_PATH=/usr/local/cuda/lib64:/usr/lib/x86_64-linux-gnu:/usr/local/ffmpeg/lib
+      - PYTHONPATH=/opt/api
+    ports:
+      - "5001:7001"
+    volumes:
+      - /home/justdial/.cache/huggingface/hub:/root/.cache/huggingface/hub
+      - /var/log/images:/var/log/images:rw
+      - /var/log/Content_bulk_process:/var/log/Content_bulk_process:rw
+      - /var/log/images_bkp:/var/log/images_bkp:rw
+      - /home/ubuntu/kashif/content_image_optimization/clip_process/api:/opt/api:rw
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              device_ids:
+                - MIG-60d6a708-f1b0-54b0-83a0-2b396432327b
+                - MIG-71db94d9-df33-5a82-82b8-76c07dfbc45b
+              # count: all
+              capabilities: [gpu, utility, compute, video, graphics, display]
+    tty: true
