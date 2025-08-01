@@ -13,8 +13,6 @@
     host="192.168.13.90"
     username="web_app"
     password="!5@uGuST1($7FrEe1Ndi@"
-[secret]
-    value="36f7yvyufrse346fug7td5s3wseecfygvy9g5"
 [mongo]
     host="mongodb://192.168.24.91:27017/"
     db="db_product"
